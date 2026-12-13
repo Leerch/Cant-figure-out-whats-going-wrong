@@ -1,0 +1,7 @@
+app/src/main/java/com/example/portalcamera/MainActivity.kt
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+.github/workflows/build.yml
